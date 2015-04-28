@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html>
 <head>
   <meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
@@ -7,7 +6,7 @@
 </head>
 
 <body>
-<h1>Configuration du serveur</h1>
+<h1>Configuration du serveur de test (préproduction)</h1>
 
 <p>Le projet « centre de formation » a un serveur de production hébergé sur
 1and1 dans un sous-domaine mis en place par Pascal Sorin.</p>
