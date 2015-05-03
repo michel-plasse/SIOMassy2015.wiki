@@ -8,3 +8,5 @@ En tant qu'administrateur, il m'est possible de créer un nouveau bulletin de no
 * un menu déroulant pour le choix du stagiaire : id + nom + prénom
 
 ### Pré-requis :
+
+* Un conseil de classe doit avoir été créé préalablement
